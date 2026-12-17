@@ -43,7 +43,7 @@ python3 -m http.server 8936 --bind 127.0.0.1    # 打开 http://127.0.0.1:8936/
 ## 发布
 
 ```bash
-rsync -avz --delete --exclude .git --exclude .DS_Store --exclude README.md ./ root@106.53.176.184:/data/guoshi-site/
+rsync -avz --delete --exclude .git --exclude .DS_Store --exclude README.md --exclude .app-root ./ <道虾 ssh 别名>:/data/guoshi-site/   # 道虾 = aibay.asia 的公网边缘机，别名自行配置
 ```
 
 只换静态文件，不用 reload nginx。`index.html` 由 nginx 以 `Cache-Control: no-cache` 下发，改完即生效；`/site/` 下的资源带短缓存。
