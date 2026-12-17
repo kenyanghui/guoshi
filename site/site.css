@@ -212,3 +212,12 @@ h2 { margin: 0 0 14px; font-size: clamp(24px, 3vw, 34px); line-height: 1.3; lett
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* 上游不可用时的说明页（道虾 nginx 在上游连不上时内部跳转到 /__down.html，即本页；状态码 503） */
+.down { min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: radial-gradient(900px 480px at 20% 0%, #0e7490 0%, #0f2e3d 55%, #081c26 100%); color: #fff; }
+.down-card { max-width: 520px; text-align: center; }
+.down-brand { display: inline-flex; align-items: center; gap: 12px; margin: 0 0 28px; font-family: var(--serif); font-size: 28px; letter-spacing: 4px; }
+.down h1 { margin: 0 0 14px; font-size: 28px; line-height: 1.35; }
+.down p { margin: 0 0 14px; line-height: 1.8; color: rgba(255, 255, 255, .82); }
+.down-actions { margin: 24px 0 28px; }
+.down-co { font-size: 14px; color: rgba(255, 255, 255, .6); }

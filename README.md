@@ -27,6 +27,7 @@ site/site.css       样式
 site/site.js        只负责页脚年份
 site/favicon.svg    「国」字印章图标
 site/shots/         平台界面截图（虚构的演示项目数据）
+down.html           上游连不上时的说明页（nginx 内部跳转，直接访问是 404）
 ```
 
 页面里的平台链接一律写绝对地址 `https://guoshi.aibay.asia/...`，这样本页放在任何路径下（包括 GitHub Pages 的 `/guoshi/`）都能跳对。
