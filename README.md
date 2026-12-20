@@ -6,6 +6,8 @@
 
 > 接手整个国仕墨匠项目（平台 + 官网）：先读平台仓库的交接说明 <https://github.com/kenyanghui/mojiang/blob/main/HANDOVER.md>。本仓库只是官网静态页。
 
+> Gitee 镜像：<https://gitee.com/kenyanghui/guoshi>（国内访问用；与 GitHub 同一提交，不自动同步）。
+
 ## 一个域名，两个角色
 
 `guoshi.aibay.asia` 同时承载官网与「国仕墨匠 · AI 职教教材编写出版平台」：
