@@ -4,6 +4,8 @@
 
 线上地址：<https://guoshi.aibay.asia/>
 
+> 接手整个国仕墨匠项目（平台 + 官网）：先读平台仓库的交接说明 <https://github.com/kenyanghui/mojiang/blob/main/HANDOVER.md>。本仓库只是官网静态页。
+
 ## 一个域名，两个角色
 
 `guoshi.aibay.asia` 同时承载官网与「国仕墨匠 · AI 职教教材编写出版平台」：
@@ -38,7 +40,14 @@ down.html           上游连不上时的说明页（nginx 内部跳转，直接
 python3 -m http.server 8936 --bind 127.0.0.1    # 打开 http://127.0.0.1:8936/
 ```
 
-改动后在 1440×900 与 390×844 两个视口各看一遍：无坏图、无横向溢出、浏览器控制台无报错。
+改动后跑一遍自检（首页与说明页 × 桌面 1440×900 与手机 390×844：无坏图、无横向溢出、无脚本错误、无失效锚点）：
+
+```bash
+npm install --no-save playwright-core     # 需要本机装有 Google Chrome；路径不同时用环境变量 CHROME 指定
+node check.cjs http://127.0.0.1:8936
+```
+
+也可以直接指向线上地址：`node check.cjs https://guoshi.aibay.asia`。
 
 ## 发布
 
